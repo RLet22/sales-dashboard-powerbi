@@ -65,7 +65,7 @@ The goal of this project was to transform raw transactional data into an executi
 
 ## Dashboard Preview
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ---
 
